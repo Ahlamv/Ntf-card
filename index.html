@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body class="bg-[hsl(217,54%,11%)] flex min-h-screen items-center justify-center font-['Outfit',sans-serif]">
+  <div class="flex flex-col w-[300px] bg-[hsl(216,50%,16%)] p-4 gap-4 rounded-lg">
+    <picture class="relative group flex rounded-lg overflow-hidden"> 
+      <img src="./images/image-equilibrium.jpg">
+      <span class="absolute inset-0 bg-[hsl(178,100%,50%)]/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+        <img src="./images/icon-view.svg">
+      </span>
+    </picture>
+    <div class="font-normal text-white text-lg hover:text-[hsl(178,100%,50%)]"> Equilibrium #3429</div>
+    <div class="font-light text-[hsl(215,51%,70%)] text-sm">Our Equilibrium collection promotes balance and calm.</div>
+  <div class="flex flex-row items-center justify-between">
+    <div class="flex flex-row gap-1 flex justify-center items-center">
+      <img src="./images/icon-ethereum.svg">
+    <div class="text-[hsl(178,100%,50%)] text-sm font-medium"> 0.041 ETH</div>
+    </div>
+     <div class="flex flex-row gap-1 lex justify-center items-center">
+      <img src="./images/icon-clock.svg" class="w-4 h-4">
+    <div class="text-[hsl(215,51%,70%)] text-sm font-medium"> 3 days left</div>
+    </div>
+  </div>
+  <div class="flex flex-row justify-left items-center gap-4">
+    <div>
+    <div class="flex border border-white rounded-full"><img src="./images/image-avatar.png" class="w-8 h-8 stroke "></div>
+    </div>
+    <div class="text-[hsl(215,51%,70%)] font-light text-sm"> Creation of <span class=" hover:text-[hsl(178,100%,50%)]">Jules Wyvern</span></div>
+  </div>
+ 
+  </div>
+</body> 
+</html>
